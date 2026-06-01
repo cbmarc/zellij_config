@@ -1,0 +1,26 @@
+theme "tokyo-night"
+pane_frames false
+
+keybinds clear-defaults=false {
+    shared_except "locked" {
+        unbind "Alt h"
+        unbind "Alt i"
+        unbind "Ctrl b"
+        unbind "Ctrl s"
+        bind "Alt 1" { MoveFocusOrTab "Left"; }
+        bind "Alt 2" { MoveTab "Left"; }
+    }
+    shared_except "locked" "scroll" "search" "tmux" {
+        unbind "Ctrl b"
+    }
+    shared_among "scroll" "search" {
+        unbind "Ctrl b"
+    }
+    shared_except "locked" "scroll" "search" {
+        unbind "Ctrl s"
+    }
+    scroll {
+        unbind "Ctrl e"
+        unbind "Ctrl s"
+    }
+}
