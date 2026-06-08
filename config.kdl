@@ -7,6 +7,8 @@ keybinds clear-defaults=false {
         unbind "Alt i"
         unbind "Ctrl b"
         unbind "Ctrl s"
+        unbind "Ctrl n"
+        unbind "Ctrl p"
         bind "Alt 1" { MoveFocusOrTab "Left"; }
         bind "Alt 2" { MoveTab "Left"; }
     }
@@ -23,4 +25,6 @@ keybinds clear-defaults=false {
         unbind "Ctrl e"
         unbind "Ctrl s"
     }
+
 }
+
